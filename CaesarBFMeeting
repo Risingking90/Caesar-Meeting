@@ -1,0 +1,15 @@
+S1A)
+
+const latinAlphabet = "abcdefghijklmnopqrstuvwxyz";
+
+
+S2A)
+
+for (let i = 0; i < friend.length; i++) {
+   console.log(i,"BRUTUS"[i])
+   console.log(`${shiftValue} ${encryptedName[i]}`)
+   }    
+
+Q1A: More readable, lowers the risk of an error, and efficientcy
+
+Q2A: It ensures a shifted index that wraps the beginning of the alphabet's bound 
